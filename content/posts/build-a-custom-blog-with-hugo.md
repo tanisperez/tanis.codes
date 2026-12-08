@@ -163,6 +163,8 @@ hugo --minify
 
 It will generate the folder `public/` with all the HTML, CSS and JavaScript files. These files can be deployed in a web server.
 
+Hugo commands get longer as flags are added, so this blog wraps them in a [Makefile](/posts/why-you-should-be-using-makefiles/) with short rules such as `make run` and `make build`.
+
 ### Draft posts
 Every post has a tag `draft: true` at the begining of the markdown files. If you build the production site, the posts will not be shown unless you change this parameter to `false`.
 
