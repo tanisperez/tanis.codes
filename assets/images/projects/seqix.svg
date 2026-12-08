@@ -1,97 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <defs>
-    <!-- Glow filters for active tiles: 0 (planet/blue), 4 (satellite/pink), 8 (infinity/magenta) -->
-    <filter id="glow-blue" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="14" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glow-pink" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="14" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glow-magenta" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="14" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-
-    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="white" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="white" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
-      <stop offset="0%" stop-color="#0D1F35"/>
-      <stop offset="100%" stop-color="#040C14"/>
-    </radialGradient>
-  </defs>
-
-  <rect width="1024" height="1024" fill="url(#bg)"/>
-
   <!--
-    Tile grid matches tiles.ts order (0-indexed, row-major):
-    0(Planet/blue)    1(Atom/violet)    2(Rocket/teal)
-    3(Star/gold)      4(Satellite/pink) 5(Pulsar/green)
-    6(Telescope/red)  7(Moon/navy)      8(Infinity/magenta)
-    tile=248px  gap=24px  offset=116px
+    Seqix icon (2.2.0, proposal A2 in the design Artifact): the free 3x3 board, every tile in
+    colour, and a sequence of three lit tiles numbered 1, 2, 3 joined by a dotted path.
+    Tile order is row-major like tiles.ts: 0 1 2 / 3 4 5 / 6 7 8. Lit: 3 (1), 1 (2), 5 (3).
   -->
-
-  <!-- Row 0 -->
-
-  <!-- Tile 0: Planet #1A3A6E / glow #60C6FF — ACTIVE -->
-  <g filter="url(#glow-blue)">
-    <rect x="116" y="116" width="248" height="248" rx="36" fill="#1A3A6E"/>
-    <rect x="116" y="116" width="248" height="248" rx="36" fill="#60C6FF" opacity="0.14"/>
-    <rect x="116" y="116" width="248" height="248" rx="36" fill="url(#shine)"/>
-    <rect x="116" y="116" width="248" height="248" rx="36" fill="none" stroke="#60C6FF" stroke-width="4" opacity="0.95"/>
-  </g>
-
-  <!-- Tile 1: Atom #3D1A78 / glow #C77DFF -->
-  <rect x="388" y="116" width="248" height="248" rx="36" fill="#3D1A78"/>
-  <rect x="388" y="116" width="248" height="248" rx="36" fill="url(#shine)"/>
-  <rect x="388" y="116" width="248" height="248" rx="36" fill="none" stroke="#C77DFF" stroke-width="2" opacity="0.4"/>
-
-  <!-- Tile 2: Rocket #780000 / glow #FF2828 -->
-  <rect x="660" y="116" width="248" height="248" rx="36" fill="#780000"/>
-  <rect x="660" y="116" width="248" height="248" rx="36" fill="url(#shine)"/>
-  <rect x="660" y="116" width="248" height="248" rx="36" fill="none" stroke="#FF2828" stroke-width="2" opacity="0.4"/>
-
-  <!-- Row 1 -->
-
-  <!-- Tile 3: Star #7A5A08 / glow #FFD700 -->
-  <rect x="116" y="388" width="248" height="248" rx="36" fill="#7A5A08"/>
-  <rect x="116" y="388" width="248" height="248" rx="36" fill="url(#shine)"/>
-  <rect x="116" y="388" width="248" height="248" rx="36" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.4"/>
-
-  <!-- Tile 4: Satellite #0E5E52 / glow #00F5D4 — ACTIVE (center) -->
-  <g filter="url(#glow-pink)">
-    <rect x="388" y="388" width="248" height="248" rx="36" fill="#0E5E52"/>
-    <rect x="388" y="388" width="248" height="248" rx="36" fill="#00F5D4" opacity="0.16"/>
-    <rect x="388" y="388" width="248" height="248" rx="36" fill="url(#shine)"/>
-    <rect x="388" y="388" width="248" height="248" rx="36" fill="none" stroke="#00F5D4" stroke-width="4" opacity="0.95"/>
-  </g>
-
-  <!-- Tile 5: Pulsar #1A6B24 / glow #39D353 -->
-  <rect x="660" y="388" width="248" height="248" rx="36" fill="#1A6B24"/>
-  <rect x="660" y="388" width="248" height="248" rx="36" fill="url(#shine)"/>
-  <rect x="660" y="388" width="248" height="248" rx="36" fill="none" stroke="#39D353" stroke-width="2" opacity="0.4"/>
-
-  <!-- Row 2 -->
-
-  <!-- Tile 6: Telescope #6A1800 / glow #FF9500 -->
-  <rect x="116" y="660" width="248" height="248" rx="36" fill="#6A1800"/>
-  <rect x="116" y="660" width="248" height="248" rx="36" fill="url(#shine)"/>
-  <rect x="116" y="660" width="248" height="248" rx="36" fill="none" stroke="#FF9500" stroke-width="2" opacity="0.4"/>
-
-  <!-- Tile 7: Moon #2C2E40 / glow #C4D0E8 -->
-  <rect x="388" y="660" width="248" height="248" rx="36" fill="#2C2E40"/>
-  <rect x="388" y="660" width="248" height="248" rx="36" fill="url(#shine)"/>
-  <rect x="388" y="660" width="248" height="248" rx="36" fill="none" stroke="#C4D0E8" stroke-width="2" opacity="0.4"/>
-
-  <!-- Tile 8: Infinity #6B0A6B / glow #FF3CFF — ACTIVE -->
-  <g filter="url(#glow-magenta)">
-    <rect x="660" y="660" width="248" height="248" rx="36" fill="#6B0A6B"/>
-    <rect x="660" y="660" width="248" height="248" rx="36" fill="#FF3CFF" opacity="0.14"/>
-    <rect x="660" y="660" width="248" height="248" rx="36" fill="url(#shine)"/>
-    <rect x="660" y="660" width="248" height="248" rx="36" fill="none" stroke="#FF3CFF" stroke-width="4" opacity="0.95"/>
-  </g>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#10284A"/>
+      <stop offset="100%" stop-color="#050B16"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- Unlit tiles (0, 2, 4, 6, 7, 8) -->
+  <rect x="116" y="116" width="248" height="248" rx="40" fill="#135C5A"/>
+  <rect x="660" y="116" width="248" height="248" rx="40" fill="#7A2020"/>
+  <rect x="388" y="388" width="248" height="248" rx="40" fill="#46297F"/>
+  <rect x="116" y="660" width="248" height="248" rx="40" fill="#145C37"/>
+  <rect x="388" y="660" width="248" height="248" rx="40" fill="#26306E"/>
+  <rect x="660" y="660" width="248" height="248" rx="40" fill="#7A3A10"/>
+  <!-- Dotted path 1 -> 2 -> 3 -->
+  <polyline points="240,512 512,240 784,512" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 44"/>
+  <!-- Lit tiles in sequence order: 3 (1), 1 (2), 5 (3) -->
+  <rect x="116" y="388" width="248" height="248" rx="40" fill="#2F86F0" stroke="#CFE8FF" stroke-width="8" filter="url(#glow)"/>
+  <rect x="388" y="116" width="248" height="248" rx="40" fill="#D99A1A" stroke="#FFF0C2" stroke-width="8" filter="url(#glow)"/>
+  <rect x="660" y="388" width="248" height="248" rx="40" fill="#E0457F" stroke="#FFD1E3" stroke-width="8" filter="url(#glow)"/>
+  <!-- Sequence numbers (Inter ExtraBold outlines, so make icon does not depend on installed fonts) -->
+  <path transform="translate(207.32 576.02) scale(0.08594 -0.08594)" d="M724.7216796875 1490V0H378.95947265625V1167.958251953125H377.199462890625L35.83984375 954.638671875V1260.240234375L403.27978515625 1490Z" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.3" stroke-width="116" paint-order="stroke"/>
+  <path transform="translate(458.32 305.05) scale(0.08594 -0.08594)" d="M77.39990234375 0V256.641357421875L630.2001953125 716.321044921875Q684.919677734375 763.04052734375 733.3995361328125 808.1402587890625Q781.87939453125 853.239990234375 812.159423828125 905.9798583984375Q842.439453125 958.7197265625 842.439453125 1025.599609375Q842.439453125 1087.959228515625 816.07958984375 1134.43896484375Q789.7197265625 1180.918701171875 741.8599853515625 1206.6585693359375Q694.000244140625 1232.3984375 628.640625 1232.3984375Q558.56103515625 1232.3984375 506.4412841796875 1200.9185791015625Q454.321533203125 1169.438720703125 425.8216552734375 1109.7989501953125Q397.32177734375 1050.1591796875 397.32177734375 965.439453125H67.439697265625Q67.439697265625 1133.439697265625 135.9197998046875 1256.559814453125Q204.39990234375 1379.679931640625 330.360107421875 1446.8399658203125Q456.3203125 1514 629.16064453125 1514Q788.160888671875 1514 911.881103515625 1456.8800048828125Q1035.601318359375 1399.760009765625 1106.1014404296875 1294.4599609375Q1176.6015625 1189.159912109375 1176.6015625 1044.759765625Q1176.6015625 937.359619140625 1135.9014892578125 850.9595947265625Q1095.201416015625 764.5595703125 1020.661376953125 686.0196533203125Q946.121337890625 607.479736328125 844.4814453125 521.919921875L564.60302734375 285.12158203125V283.12158203125H1181.801513671875V0Z" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.3" stroke-width="116" paint-order="stroke"/>
+  <path transform="translate(728.32 578.09) scale(0.08594 -0.08594)" d="M645.84033203125 -24Q446.999755859375 -24 317.599609375 48.7601318359375Q188.199462890625 121.520263671875 124.6195068359375 241.2603759765625Q61.03955078125 361.00048828125 61.03955078125 501.4404296875H401.12158203125Q401.12158203125 423.040771484375 430.1014404296875 366.281005859375Q459.081298828125 309.521240234375 513.4210205078125 279.5213623046875Q567.7607421875 249.521484375 643.3603515625 249.521484375Q713.43994140625 249.521484375 766.61962890625 273.88134765625Q819.79931640625 298.2412109375 849.619140625 342.220947265625Q879.43896484375 386.20068359375 879.43896484375 443.560302734375Q879.43896484375 500.760009765625 846.9991455078125 543.039794921875Q814.559326171875 585.319580078125 755.9996337890625 608.8194580078125Q697.43994140625 632.3193359375 617.84033203125 632.3193359375H479.60009765625V883.5205078125H617.84033203125Q691.800048828125 883.5205078125 745.2998046875 904.7803955078125Q798.799560546875 926.040283203125 827.8994140625 965.340087890625Q856.999267578125 1004.639892578125 856.999267578125 1058.6396484375Q856.999267578125 1115.279296875 830.0194091796875 1157.9190673828125Q803.03955078125 1200.558837890625 755.81982421875 1224.3187255859375Q708.60009765625 1248.07861328125 646.00048828125 1248.07861328125Q581.40087890625 1248.07861328125 531.901123046875 1221.958740234375Q482.4013671875 1195.8388671875 454.521484375 1148.59912109375Q426.6416015625 1101.359375 426.6416015625 1037.759765625H89.99951171875Q89.99951171875 1174.27978515625 157.1995849609375 1281.9598388671875Q224.399658203125 1389.639892578125 349.2398681640625 1451.8199462890625Q474.080078125 1514 646.240478515625 1514Q804.520751953125 1514 927.200927734375 1460.760009765625Q1049.881103515625 1407.52001953125 1119.3411865234375 1314.280029296875Q1188.80126953125 1221.0400390625 1188.80126953125 1099.0400390625Q1188.80126953125 968.559814453125 1106.6611328125 884.099853515625Q1024.52099609375 799.639892578125 898.0009765625 779.1201171875V776.1201171875Q1005.921142578125 763.920166015625 1080.981201171875 712.64013671875Q1156.041259765625 661.360107421875 1195.4212646484375 585.06005859375Q1234.80126953125 508.760009765625 1234.80126953125 420Q1234.80126953125 292.280029296875 1160.0811767578125 191.780029296875Q1085.361083984375 91.280029296875 952.90087890625 33.6400146484375Q820.440673828125 -24 645.84033203125 -24Z" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.3" stroke-width="116" paint-order="stroke"/>
 </svg>
