@@ -52,7 +52,7 @@ After a few minutes, our SSD will have the Ubuntu Server 22.04 image ready to us
 
 ## Boot our Raspberry Pi 4
 
-Now, you can connect the SSD to your Raspberry Pi 4 using an USB to SATA adapter and boot the Pi from there. After a few minutes, Ubuntu 22.04 will be up and running. 
+Now, you can connect the SSD to your Raspberry Pi 4 using an USB to SATA adapter and boot the Pi from there. After a few minutes, Ubuntu 22.04 will be up and running.
 
 ![Ubuntu 22.04 running on a Raspberry Pi 4](/images/how-to-boot-raspberry-pi-4-from-ssd/raspberry-pi-4-ubuntu-22.04.png#center)
 
@@ -109,5 +109,5 @@ sudo -E rpi-eeprom-config --edit
 
 ## Related articles
 
-* [How to secure a ssh server](/posts/how-to-secure-a-ssh-server/)
+* [How to secure an SSH server](/posts/how-to-secure-a-ssh-server/)
 * [Set up OpenVPN server](/posts/set-up-openvpn-server/)
