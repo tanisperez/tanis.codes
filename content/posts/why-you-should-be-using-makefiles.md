@@ -1,10 +1,11 @@
 ---
 title: "Why you should be using Makefiles"
 date: 2022-08-19T17:06:00+02:00
+lastmod: 2026-11-09T12:00:00+01:00
 draft: false
 toc: true
 image: "/images/icons/makefile.svg"
-description: "A Makefile is a text file which defines rules for building software using the make program, but you can use it for everything you want."
+description: "Learn Makefile syntax, how make decides what to rebuild, phony targets and variables, with real Makefile examples for Hugo, npm, Maven and Docker."
 tags:
   - makefile
   - build tools
@@ -60,6 +61,12 @@ On macOS, it can be easily installed using Homebrew:
 brew install make
 ```
 
+Homebrew installs it as `gmake`, so as not to clash with the older version of `make` included in the Xcode Command Line Tools. To call it `make`, its `gnubin` folder must be added to the `PATH`:
+
+```bash
+PATH="$HOMEBREW_PREFIX/opt/make/libexec/gnubin:$PATH"
+```
+
 ### Make command syntax
 
 The basic syntax for the `make` program is as follows:
@@ -98,7 +105,7 @@ second:
 If we run the `make` command again, the output will remain the same as before. However, we can execute a specific rule using the following command:
 
 ```bash
-make hello
+make first
 echo "Hello World!"
 Hello World!
 
@@ -127,7 +134,81 @@ echo "This is another rule"
 This is another rule
 ```
 
-This is a very basic demonstration. For a more detailed guide on Makefiles, please refer to [this resource](https://makefiletutorial.com).
+### How make decides what to run
+
+The examples above use `make` as a command launcher, but its original job is to avoid repeating work. A target is normally a **file**, and `make` compares its modification time with the time of its prerequisites. The recipe only runs if the target does not exist or if a prerequisite is newer.
+
+This `Makefile` compiles a small C program:
+
+```makefile
+CFLAGS ?= -O2 -Wall
+
+hello: hello.c
+	$(CC) $(CFLAGS) -o $@ $<
+```
+
+`$@` is an automatic variable with the name of the target (`hello`), and `$<` holds the first prerequisite (`hello.c`). The second `make` does nothing, because the source code has not changed. After `touch` updates the time of the source file, the program is compiled again:
+
+```bash
+make
+cc -O2 -Wall -o hello hello.c
+
+make
+make: 'hello' is up to date.
+
+touch hello.c
+make
+cc -O2 -Wall -o hello hello.c
+```
+
+### Phony targets
+
+That file comparison has a surprising side effect. When a rule like `build` does not produce a file with its name, nothing prevents a file or a folder called `build` from existing in the project, which is very common. In that case, `make` assumes that the target is already up to date and the recipe is silently skipped:
+
+```bash
+mkdir build
+make build
+make: 'build' is up to date.
+```
+
+The solution is to declare the rules that are really commands as `.PHONY`, so that `make` runs them regardless of the files in the folder:
+
+```makefile
+.PHONY: build
+
+build:
+	echo "building"
+```
+
+### Variables
+
+Variables avoid repeating values, and they can be overridden from the command line. The assignment `?=` only sets the value if it has not been defined yet:
+
+```makefile
+IMAGE ?= myapp
+TAG ?= latest
+
+.PHONY: build
+
+build:
+	docker build -t $(IMAGE):$(TAG) .
+```
+
+Now `make build` uses the default values, and `make build TAG=1.2.0` changes the tag without editing the file. In a recipe, a `$` that belongs to the shell must be written as `$$`.
+
+### Useful details
+
+- **`@` at the start of a command** prevents `make` from printing it before running it, which gives a cleaner output.
+- **`make -n`** prints the commands without running them. It is a safe way of checking what an unknown `Makefile` is going to do.
+- **`make -B`** forces all the targets to be rebuilt, even if they are up to date.
+
+The most common error when starting is using spaces instead of a tab to indent a recipe. The message does not mention tabs, so it is not obvious at first:
+
+```bash
+Makefile:2: *** missing separator.  Stop.
+```
+
+For a more detailed guide on Makefiles, please refer to [this resource](https://makefiletutorial.com).
 
 ## The importance of using Makefiles
 
@@ -206,6 +287,47 @@ dependency-check:
 	mvn clean verify -DskipTests -Pdependency-check
 ```
 
+These examples leave out `.PHONY` to keep them short. In a real project, rules such as `test`, `build` or `package` should be declared as phony, for the reason explained above.
+
+## A self-documented Makefile
+
+A `Makefile` can list its own rules. If every rule includes a comment starting with `##`, a `help` rule can extract them, and `.DEFAULT_GOAL` makes it the rule that runs with a plain `make`:
+
+```makefile
+IMAGE ?= myapp
+TAG ?= latest
+
+.DEFAULT_GOAL := help
+
+.PHONY: help build run
+
+help: ## Show the available rules
+	@grep -E '^[a-zA-Z_-]+:.*## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*## "}; {printf "%-10s %s\n", $$1, $$2}'
+
+build: ## Build the Docker image
+	docker build -t $(IMAGE):$(TAG) .
+
+run: build ## Build and run the Docker image
+	docker run --rm $(IMAGE):$(TAG)
+```
+
+Anyone new to the project can type `make` and see what is available:
+
+```bash
+make
+help       Show the available rules
+build      Build the Docker image
+run        Build and run the Docker image
+```
+
+## When a Makefile is not the right tool
+
+A `Makefile` is not always the best option:
+
+- **Windows**: `make` is not installed by default, so a team working on native Windows would need an extra step or WSL.
+- **Complex logic**: recipes run in the shell, line by line, and each line in its own shell by default. Beyond a few commands, a script called from the rule is easier to maintain.
+- **Commands only**: if the file comparison is never used, tools such as [just](https://github.com/casey/just) or [Task](https://taskfile.dev/) offer a simpler syntax, with no tabs or `.PHONY`, at the cost of an extra dependency. The advantage of `make` is that it is already available on most Linux and macOS development machines.
+
 ## Conclusion
 
 Makefiles are invaluable when joining a new team or supporting a legacy project that lacks documentation. If such a project includes a **Makefile**, you can at least build and run the project, even in the absence of technical documentation.
@@ -217,3 +339,9 @@ Makefiles are straightforward plain text files that seamlessly integrate with a 
 * Make: https://en.wikipedia.org/wiki/Make_(software)
 * Makefile: https://en.wikipedia.org/wiki/Make_(software)#Makefile
 * Make files tutorial: https://makefiletutorial.com/
+* GNU make manual, phony targets: https://www.gnu.org/software/make/manual/html_node/Phony-Targets.html
+
+## Related articles
+
+* [Build a custom blog with Hugo](/posts/build-a-custom-blog-with-hugo/)
+* [Deploy a Hugo website to Cloudflare](/posts/deploy-hugo-website-to-cloudflare/)
