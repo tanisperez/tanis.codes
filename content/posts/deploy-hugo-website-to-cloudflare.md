@@ -95,6 +95,8 @@ Finally, choose the Framework preset and enter the build command. In my case, th
 hugo --minify --config config-pro.toml
 ```
 
+To build it locally, this same command is available as the `build` rule of the blog's [Makefile](/posts/why-you-should-be-using-makefiles/).
+
 ![Build settings](/images/deploy-hugo-website-to-cloudflare/build-settings.png)
 
 Once completed, your website will be deployed globally!
