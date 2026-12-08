@@ -106,3 +106,7 @@ sudo systemctl restart openvpn-server@server.service
 * OpenVPN Nyr installation script: https://github.com/Nyr/openvpn-install
 * OpenVPN client: https://openvpn.net/vpn-client/
 * Cheap VPS list: https://www.cheapvpslist.com/
+
+## Related articles
+
+* [How to secure an SSH server on Ubuntu](/posts/how-to-secure-a-ssh-server/)
