@@ -206,11 +206,13 @@
    .button + .button margin-left doubles it here and, on desktop where
    these buttons are width:100% in a column, pushes the second one out
    of alignment with the first. */
-.project-card__links .button + .button {
+.project-card__links .button + .button,
+.app-card__links .button + .button {
     margin-left: 0;
 }
 
-.project-card__links .button-accent {
+.project-card__links .button-accent,
+.app-card__links .button-accent {
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -224,6 +226,120 @@
     width: 14px;
     height: 14px;
     flex: none;
+}
+
+/* Section headings of the projects page: "Mobile apps" (store apps with
+   their own page) and "Desktop & web" (free apps that link out). */
+.projects-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 12px;
+    margin-bottom: 12px;
+}
+
+.projects-section--apps {
+    margin-top: 34px;
+}
+
+.projects-section__title {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.projects-section__tags {
+    display: flex;
+    gap: 5px;
+}
+
+.projects-section__intro {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--color-text-secondary);
+}
+
+/* Static label (platform), styled like .chip but not interactive. */
+.project-tag {
+    display: inline-block;
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: #b9b9b9;
+    background: var(--color-surface-hover);
+    border: 1px solid #2a2a2a;
+    border-radius: 6px;
+    padding: 2px 7px;
+}
+
+.apps-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+}
+
+.app-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 14px;
+}
+
+.app-card__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.app-card__icon {
+    width: 40px;
+    height: 40px;
+    flex: none;
+    border-radius: 9px;
+    display: block;
+}
+
+.app-card__heading {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.app-card__name {
+    margin: 0;
+    font-size: 16.5px;
+    font-weight: 800;
+}
+
+.app-card__name a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.app-card__platforms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.app-card__description {
+    flex: 1;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--color-text-secondary);
+}
+
+.app-card__links {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 @media (min-width: 760px) {
@@ -310,5 +426,72 @@
     .project-card__links .button-accent {
         justify-content: center;
         width: 100%;
+    }
+
+    .projects-section {
+        margin-bottom: 14px;
+    }
+
+    .projects-section--apps {
+        margin-top: 48px;
+        margin-bottom: 16px;
+    }
+
+    .projects-section__title {
+        font-size: 24px;
+    }
+
+    .projects-section__tags {
+        gap: 6px;
+    }
+
+    .projects-section__intro {
+        font-size: 14.5px;
+        line-height: 1.6;
+    }
+
+    .project-tag {
+        font-size: 11px;
+        padding: 3px 8px;
+    }
+
+    .apps-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .app-card {
+        gap: 11px;
+        padding: 18px;
+    }
+
+    .app-card__header {
+        gap: 14px;
+    }
+
+    .app-card__icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 12px;
+    }
+
+    .app-card__heading {
+        gap: 6px;
+    }
+
+    .app-card__name {
+        font-size: 18px;
+    }
+
+    .app-card__platforms {
+        gap: 6px;
+    }
+
+    .app-card__description {
+        font-size: 13.5px;
+    }
+
+    .app-card__links .button-accent {
+        font-size: 12px;
     }
 }

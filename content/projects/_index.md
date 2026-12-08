@@ -1,3 +1,55 @@
 ---
 title: "Projects"
+# Free desktop and web apps, listed in the "Desktop & web" section.
+# They have no page of their own: the card opens `url`, and `label` names that button.
+apps:
+  - name: "Draw"
+    icon: "/images/projects/draw.svg"
+    platforms: ["Web"]
+    description: "Architecture diagrams in the browser, an alternative to draw.io. Diagrams are plain YAML files, and the code and the canvas edit the same model."
+    label: "Open"
+    url: "https://draw.tanis.codes"
+    github: "https://github.com/tanisperez/draw"
+  - name: "Postino"
+    icon: "/images/projects/postino.svg"
+    platforms: ["Linux", "Windows", "macOS"]
+    description: "A native HTTP client without accounts or cloud. Your requests live as plain files on your disk, ready for git."
+    label: "Website"
+    url: "https://postino.tanis.codes"
+    github: "https://github.com/tanisperez/postino"
+  - name: "Ted"
+    icon: "/images/projects/ted.svg"
+    platforms: ["Linux", "Windows", "macOS"]
+    description: "A fast native text editor. It opens a 100 MB log in under 100 ms and scrolls it at the display's refresh rate."
+    label: "Website"
+    url: "https://ted.tanis.codes"
+    github: "https://github.com/tanisperez/ted"
+  - name: "Vano"
+    icon: "/images/projects/vano.svg"
+    platforms: ["Linux", "Windows", "macOS"]
+    description: "A native disk analyzer. See what fills your disk in an animated treemap and move the clutter to the Trash safely."
+    label: "Website"
+    url: "https://vano.tanis.codes"
+    github: "https://github.com/tanisperez/vano"
+  - name: "Tanis Terminal"
+    icon: "/images/projects/terminal.svg"
+    platforms: ["Linux", "Windows", "macOS"]
+    description: "A fast native terminal built on libghostty, with a profile for every shell and the coding agents' token usage at a glance."
+    label: "Website"
+    url: "https://terminal.tanis.codes"
+    github: "https://github.com/tanisperez/terminal"
+  - name: "Nastro"
+    icon: "/images/projects/nastro.svg"
+    platforms: ["Linux", "Windows", "macOS"]
+    description: "A skinnable desktop music player with a 10-band equalizer and a playlist dock, for the audio files on your computer."
+    label: "Website"
+    url: "https://nastro.tanis.codes"
+    github: "https://github.com/tanisperez/nastro"
+  - name: "Latexo"
+    icon: "/images/projects/latexo.svg"
+    platforms: ["Linux", "Windows"]
+    description: "A native system monitor: CPU, GPU, memory, disks, network and temperatures in live charts, with alerts on the rules you set."
+    label: "Download"
+    url: "https://github.com/tanisperez/latexo/releases/latest"
+    github: "https://github.com/tanisperez/latexo"
 ---
