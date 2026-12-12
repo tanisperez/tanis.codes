@@ -14,18 +14,20 @@ ChessCounter teaches popular chess openings through guided, move-by-move lessons
 
 ChessCounter includes:
 
-- **Guided opening lessons** for 13 openings and traps, each one teachable from both White and Black, with several named variants per opening to drill.
+- **Guided opening lessons** for 25 openings and traps, every opening system teachable from both White and Black, with 288 named variants to drill.
 - **Free play**: a full unscripted game against a built-in chess engine.
 - **Play in person**: pass-and-play on a single device, no engine, board orientation flips automatically after every move.
-- **Identify the opening**: watch a random opening unfold and name it as fast as you can from a set of candidates, then, for the two traps, play out the actual refutation.
+- **Identify the opening**: watch a random opening unfold and name it as fast as you can from a set of candidates, then, for the three traps, play out the actual refutation.
 - **Points and a day streak** that track your progress across every mode.
 - **Light and dark themes**, and a choice of piece art sets.
 
 ## Nothing ever leaves your device
 
-ChessCounter has no account, no cloud and no server component of any kind: it makes no network requests at all. Your preferences, your lesson progress and your points/streak are stored locally on your device and are never seen by anyone else.
+ChessCounter has no account, no cloud and no server component of any kind. Your preferences, your lesson progress and your points/streak are stored locally on your device and are never seen by anyone else. The only time it goes online is to check ChessCounter Pro with the store.
 
-ChessCounter is free, with no in-app purchases.
+ChessCounter is free to download, and every opening comes with free variants. **ChessCounter Pro**, an optional one-time purchase, unlocks every variant. No subscriptions and no ads.
+
+On Google Play and the App Store, ChessCounter is listed as **Learn Chess Openings: Trainer**.
 
 ## Download
 

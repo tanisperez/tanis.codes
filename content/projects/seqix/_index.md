@@ -1,6 +1,6 @@
 ---
 title: "Seqix"
-description: "A space-themed memory sequence game for iOS, Android and web"
+description: "A space-themed memory sequence game for iOS and Android"
 draft: false
 layout: "single"
 icon: "/images/projects/seqix.svg"
@@ -16,6 +16,8 @@ Seqix is a space-themed memory sequence game. The computer lights up a series of
 The free game features a 3×3 board with 9 space-themed tiles: Planet, Atom, Rocket, Star, Satellite, Pulsar, Telescope, Moon and Infinity. Flash speed and player timeout both scale with the sequence length, so rounds get tenser as you advance. Seqix is available in 9 languages: English, Spanish, French, German, Portuguese, Japanese, Chinese, Korean and Russian.
 
 A single **Seqix Pro** in-app purchase unlocks a bigger 4×4 board, letters/icons tile modes, Reverse and Blitz game modes, extra visual themes and sound packs; everything else stays free.
+
+On Google Play and the App Store, Seqix is listed as **Memory Game: Pattern Sequence**.
 
 ## Watch it in action
 

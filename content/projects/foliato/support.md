@@ -6,7 +6,7 @@ draft: false
 
 *[Leer en español](/projects/foliato/soporte/)*
 
-Foliato is a PDF viewer and toolkit for iOS and Android. It opens, reads and reworks PDFs entirely on your device — nothing is ever uploaded. See the [Foliato Privacy Policy](/projects/foliato/privacy-policy/) for details on how it handles files and data.
+Foliato is a PDF viewer and toolkit for iOS and Android, listed on the stores as "PDF Signature: Offline Tools". It opens, reads and reworks PDFs entirely on your device, and nothing is ever uploaded. See the [Foliato Privacy Policy](/projects/foliato/privacy-policy/) for details on how it handles files and data.
 
 ## What each tool does
 
@@ -41,10 +41,10 @@ No, Foliato doesn't use the camera. It works with PDFs and photos you already ha
 No, Foliato doesn't do any file-format conversion beyond turning your own photos into a PDF.
 
 **Can I add or remove a password on a PDF?**
-No, Foliato doesn't support protecting or removing passwords from a PDF.
+Yes. Foliato can protect a PDF with a password and remove it, on your device. The password is never stored.
 
 **Can I fill in a form, or highlight and annotate a PDF?**
-Not yet. Highlighting, notes and shape annotations are planned for a future version — 1.0 ships the viewer as a reader only. Form filling isn't currently on the roadmap.
+Decorate, part of Foliato Pro, adds stamps, marks, highlights, shapes and text to a PDF. Form filling isn't currently on the roadmap.
 
 **Does Foliato use the Internet?**
 Your PDFs never leave your device, and almost everything works with no connection. Two features contact third-party servers when you use them: signing with a certificate (it asks a public timestamping authority for a timestamp and the certificate's issuer whether it was revoked) and the revocation check when you open a signature's certificate, which you can turn off in Settings. Neither sends your document or your certificate. See the [privacy policy](/projects/foliato/privacy-policy/).
@@ -56,7 +56,7 @@ Sign with certificate produces a real cryptographic signature in the standard PA
 No. Foliato has no account and no cloud component — everything happens locally on the device you're using.
 
 **Is there a paid version or in-app purchase?**
-Foliato is entirely free, with no in-app purchases.
+The tools listed above are free. Foliato Pro is an optional one-time purchase that adds batch signing, several saved signatures and Decorate. There is no subscription. "Restore purchases" is in Settings.
 
 ## Requirements
 
@@ -65,4 +65,4 @@ Foliato is entirely free, with no in-app purchases.
 
 ## Contact
 
-If Foliato isn't working as expected, or you have a question or a feature request, reach out via the [tanis.codes contact](/posts/) page or open an issue on the [GitHub repository](https://github.com/tanisperez).
+If Foliato isn't working as expected, or you have a question or a feature request, open an issue on [GitHub](https://github.com/tanisperez).

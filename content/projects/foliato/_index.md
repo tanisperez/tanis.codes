@@ -34,7 +34,9 @@ Foliato has no account, no cloud and no server component. There's no analytics, 
 
 Two features do look things up online, and only when you use them: signing with a certificate (a timestamp and a revocation check) and the revocation check when you open a signature's certificate, which you can turn off in Settings. They never send your document or your certificate, only a fingerprint of the signature or the certificate's serial number. The [privacy policy](/projects/foliato/privacy-policy/) explains exactly what is sent and to whom.
 
-Foliato is free, with no in-app purchases.
+Foliato is free, and the tools above stay free. **Foliato Pro**, an optional one-time purchase, adds batch signing, several saved signatures and decorating a PDF with stamps, marks, highlights, shapes and text. No subscriptions and no ads.
+
+On Google Play and the App Store, Foliato is listed as **PDF Signature: Offline Tools**.
 
 ## Watch it in action
 

@@ -1,28 +1,53 @@
 ---
 title: "Seqix – Privacy Policy"
-description: "Privacy policy for the Seqix mobile and web application"
+description: "Privacy policy for the Seqix mobile application (Memory Game: Pattern Sequence), by Estanislao R. Pérez Nartallo"
 draft: false
 ---
 
 *[Leer en español](/projects/seqix/privacidad/)*
 
-*Last updated: June 28, 2026*
+*Last updated: December 12, 2026*
 
-This Privacy Policy describes how Seqix ("the App") handles information when you use it on iOS, Android or the web.
+This Privacy Policy describes how Seqix ("the App") handles information when you use it on iOS or Android.
 
-## No Data Collection
+## Who this policy covers
 
-Seqix does not collect, store, transmit or share any personal information. Specifically:
+- **App**: Seqix.
+- **Name on Google Play and the App Store**: Memory Game: Pattern Sequence (English), Juego de Memoria: Secuencias (Spanish), and the matching translated name in each of the App's other languages.
+- **Package name / bundle ID**: `codes.tanis.seqix`.
+- **Developer**: Estanislao R. Pérez Nartallo, an individual developer publishing as tanis.codes.
+- **Contact**: through [GitHub](https://github.com/tanisperez).
 
-- **No account or registration** — no name, email address or any other personal identifier is required or requested.
-- **No analytics or tracking** — no analytics SDK, advertising network or third-party tracking service is used.
-- **No location data** — the App does not access your device's location.
-- **No camera or microphone** — the App does not access your camera, microphone or contacts.
-- **No purchases** — the App has no in-app purchases or subscriptions.
+The developer is the person responsible for the App and for this policy.
 
-## Local Storage
+## What is stored on your device
 
-The App stores your high score and leaderboard locally on your device using the device's own storage. This data never leaves your device and is not accessible to anyone other than you.
+Seqix stores the following locally, using the operating system's standard app storage:
+
+- **Your high scores and leaderboard**, with the name you type for each entry.
+- **The last name you typed**, so it is filled in for your next game.
+- **Your settings**: language, mute and game options.
+- **Whether Seqix Pro is unlocked**, so it keeps working without a connection.
+- **A counter of played games**, used only to decide when to show the operating system's own "rate this app" prompt (through Google's and Apple's native review APIs). The App does not see whether you actually left a rating.
+
+None of this ever leaves your device, and none of it is shared with anyone, including the developer. Uninstalling the App deletes all of it.
+
+## Seqix Pro (in-app purchase)
+
+Seqix Pro is an optional one-time purchase that unlocks extra boards, game modes, themes and sound packs. It is sold through Google Play on Android and the App Store on iOS, and the purchase is handled entirely by Google or Apple under their own privacy policies. The developer never sees your name, payment details or store account.
+
+To show the price and to check whether you own Pro, the App asks the store for the product and for your past purchases of it. This is the only time the App goes online. The App only keeps the answer, whether Pro is unlocked, on your device.
+
+## No data collection
+
+Seqix does not collect, transmit or share any personal information. Specifically:
+
+- **No account or registration**: no email address or any other personal identifier is required. The leaderboard name is optional, can be anything, and stays on your device.
+- **No analytics or tracking**: no analytics SDK, advertising network or third-party tracking service is used.
+- **No ads**: the App shows no advertising.
+- **No location data**: the App does not access your device's location.
+- **No camera, microphone or contacts**: the App does not access any of them.
+- **No subscriptions**: Seqix Pro is a one-time purchase, and no purchase information is collected by the developer.
 
 ## Children's Privacy
 
@@ -34,4 +59,4 @@ If this policy changes in the future, the updated version will be published at t
 
 ## Contact
 
-If you have any questions about this Privacy Policy, you can reach out via the [tanis.codes contact](/posts/) page or open an issue on the [GitHub repository](https://github.com/tanisperez).
+If you have any questions about this Privacy Policy, contact Estanislao R. Pérez Nartallo by opening an issue on [GitHub](https://github.com/tanisperez).

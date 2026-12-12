@@ -6,7 +6,7 @@ draft: false
 
 *[Read in English](/projects/foliato/support/)*
 
-Foliato es un visor y un conjunto de herramientas de PDF para iOS y Android. Abre, lee y transforma PDFs íntegramente en tu dispositivo: tus PDFs nunca se suben a ningún servidor. Consulta la [política de privacidad de Foliato](/projects/foliato/privacidad/) para saber cómo trata los ficheros y los datos.
+Foliato es un visor y un conjunto de herramientas de PDF para iOS y Android, que aparece en las tiendas como "Firmar Documentos PDF". Abre, lee y transforma PDFs íntegramente en tu dispositivo: tus PDFs nunca se suben a ningún servidor. Consulta la [política de privacidad de Foliato](/projects/foliato/privacidad/) para saber cómo trata los ficheros y los datos.
 
 ## Qué hace cada herramienta
 
@@ -41,10 +41,10 @@ No, Foliato no usa la cámara. Trabaja con PDFs y fotos que ya tienes.
 No, Foliato no hace ninguna conversión de formato más allá de convertir tus propias fotos en un PDF.
 
 **¿Puedo añadir o quitar una contraseña a un PDF?**
-No, Foliato no permite proteger ni quitar contraseñas de un PDF.
+Sí. Foliato puede proteger un PDF con contraseña y quitarla, en tu dispositivo. La contraseña no se guarda nunca.
 
 **¿Puedo rellenar un formulario, o resaltar y anotar un PDF?**
-Todavía no. El resaltado, las notas y las formas están previstos para una versión futura; la 1.0 incluye el visor solo como lector. Rellenar formularios no está por ahora en el plan.
+Decorar, incluido en Foliato Pro, añade sellos, marcas, resaltado, formas y texto a un PDF. Rellenar formularios no está por ahora en el plan.
 
 **¿Foliato usa Internet?**
 Tus PDFs nunca salen de tu dispositivo y casi todo funciona sin conexión. Dos funciones contactan con servidores de terceros cuando las usas: firmar con certificado (pide un sello de tiempo a una autoridad pública y pregunta al emisor del certificado si fue revocado) y la comprobación de revocación al abrir el certificado de una firma, que puedes desactivar en Ajustes. Ninguna envía tu documento ni tu certificado. Consulta la [política de privacidad](/projects/foliato/privacidad/).
@@ -56,7 +56,7 @@ Firmar con certificado produce una firma criptográfica real en el formato está
 No. Foliato no tiene cuenta ni ningún componente en la nube: todo ocurre de forma local en el dispositivo que estés usando.
 
 **¿Hay una versión de pago o compras integradas?**
-Foliato es totalmente gratuita, sin compras integradas.
+Las herramientas de la lista son gratis. Foliato Pro es una compra única y opcional que añade firmar en lote, varias firmas guardadas y Decorar. No hay suscripción. «Restaurar compras» está en Ajustes.
 
 ## Requisitos
 
@@ -65,4 +65,4 @@ Foliato es totalmente gratuita, sin compras integradas.
 
 ## Contacto
 
-Si Foliato no funciona como esperas, o tienes una pregunta o una sugerencia, escribe a través de la página de [contacto de tanis.codes](/posts/) o abre un issue en el [repositorio de GitHub](https://github.com/tanisperez).
+Si Foliato no funciona como esperas, o tienes una pregunta o una sugerencia, abre un issue en [GitHub](https://github.com/tanisperez).

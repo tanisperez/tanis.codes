@@ -1,24 +1,34 @@
 ---
 title: "Foliato – Privacy Policy"
-description: "Privacy policy for the Foliato mobile application"
+description: "Privacy policy for the Foliato mobile application (PDF Signature: Offline Tools), by Estanislao R. Pérez Nartallo"
 draft: false
 ---
 
 *[Leer en español](/projects/foliato/privacidad/)*
 
-*Last updated: October 19, 2026*
+*Last updated: December 12, 2026*
 
 This Privacy Policy describes how Foliato ("the App") handles information when you use it on iOS or Android.
 
+## Who this policy covers
+
+- **App**: Foliato.
+- **Name on Google Play and the App Store**: PDF Signature: Offline Tools (English), Firmar Documentos PDF (Spanish), and the matching translated name in each of the App's other languages.
+- **Package name / bundle ID**: `codes.tanis.foliato`.
+- **Developer**: Estanislao R. Pérez Nartallo, an individual developer publishing as tanis.codes.
+- **Contact**: through [GitHub](https://github.com/tanisperez).
+
+The developer is the person responsible for the App and for this policy.
+
 ## Your files never leave your device
 
-Foliato is a PDF viewer and toolkit that runs entirely on your device. Opening, viewing, merging, splitting, reordering, rotating, signing, watermarking, numbering, protecting a PDF with a password, removing a password, or turning images into a PDF — every one of these operations is performed locally by the App. Foliato has no server component: it never uploads a PDF, an image, or any part of their content anywhere, and it has no way to do so.
+Foliato is a PDF viewer and toolkit that runs entirely on your device. Opening, viewing, merging, splitting, reordering, rotating, signing, watermarking, numbering, protecting a PDF with a password, removing a password, or turning images into a PDF: every one of these operations is performed locally by the App. Foliato has no server component: it never uploads a PDF, an image, or any part of their content anywhere, and it has no way to do so.
 
-There are two features that contact the Internet, described in full under "The two features that go online" below. Neither sends your document.
+There are two features that contact the Internet, described in full under "The two features that go online" below. Neither sends your document. The App also talks to Google Play or the App Store about Foliato Pro, described under "Foliato Pro (in-app purchase)".
 
 ## Temporary copies made by the operating system
 
-When you choose a PDF or an image through the system file or photo picker, the operating system — not Foliato — copies that file into the App's private cache so the App can read it. That copy is local to your device, is not accessible to anyone else, and is periodically cleared by the operating system itself.
+When you choose a PDF or an image through the system file or photo picker, the operating system, not Foliato, copies that file into the App's private cache so the App can read it. That copy is local to your device, is not accessible to anyone else, and is periodically cleared by the operating system itself.
 
 On iOS specifically, opening a PDF from another app via "Open with" can leave a copy in the App's `Documents/Inbox` folder, which is how iOS delivers incoming files to an app. That copy is also local to your device and governed by iOS's own storage rules.
 
@@ -55,19 +65,28 @@ Foliato stores the following locally, using the operating system's standard app 
 
 - **Your preferences**: language, light/dark theme, whether to check revocation online, and whether the visible signature stamp shows your ID number.
 - **A counter of completed exports**, used only to decide when it's reasonable to show the operating system's own "rate this app" prompt (via Apple's and Google's native review APIs). Foliato does not see whether you actually left a rating; that's handled entirely by the App Store or Google Play.
+- **Your saved signatures and custom stamps**, only the ones you choose to save.
+- **Whether Foliato Pro is unlocked**, so it keeps working without a connection.
 - **Saved certificates, only if you choose to save them.** A certificate file (`.p12` or `.pfx`) you save is stored encrypted on the device (AES-256-GCM). The encryption key is kept in the iOS Keychain or the Android Keystore, tied to this device and not carried over to another device through a backup. **Your certificate's password is never stored**: Foliato asks for it every time you sign. You can delete a saved certificate at any time in Settings (swipe it to the left), and if you uninstall the app Foliato removes any leftover key the next time it is installed.
 
 None of this ever leaves your device.
 
+## Foliato Pro (in-app purchase)
+
+Foliato Pro is an optional one-time purchase that unlocks extra features, such as batch signing, more saved signatures and decorating a PDF with stamps and marks. It is sold through Google Play on Android and the App Store on iOS, and the purchase is handled entirely by Google or Apple under their own privacy policies. The developer never sees your name, payment details or store account.
+
+To show the price and to check whether you own Pro, the App asks the store for the product and for your past purchases of it. The App only keeps the answer, whether Pro is unlocked, on your device.
+
 ## No data collection
 
-Foliato has no accounts, no server and no analytics, and does not collect personal information. The only requests the app makes are the ones described above, which go straight from your device to the timestamp or certificate-authority server; Foliato never receives them. Specifically:
+Foliato has no accounts, no server and no analytics, and does not collect personal information. Apart from the store check for Foliato Pro, the only requests the app makes are the ones described above, which go straight from your device to the timestamp or certificate-authority server; Foliato never receives them. Specifically:
 
 - **No account or registration**: no name, email address or any other personal identifier is required or requested.
 - **No analytics or tracking**: no analytics SDK, advertising network or third-party tracking service is used.
 - **No location data**: the App does not access your device's location.
 - **No camera or microphone**: the App does not access your camera or microphone.
-- **No purchases**: Foliato has no in-app purchases or subscriptions.
+- **No ads**: the App shows no advertising.
+- **No subscriptions**: Foliato Pro is a one-time purchase, and no purchase information is collected by the developer.
 
 ## Children's Privacy
 
@@ -79,4 +98,4 @@ If this policy changes in the future, the updated version will be published at t
 
 ## Contact
 
-If you have any questions about this Privacy Policy, you can reach out via the [tanis.codes contact](/posts/) page or open an issue on the [GitHub repository](https://github.com/tanisperez).
+If you have any questions about this Privacy Policy, contact Estanislao R. Pérez Nartallo by opening an issue on [GitHub](https://github.com/tanisperez).
