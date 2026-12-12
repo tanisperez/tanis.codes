@@ -36,6 +36,14 @@ En iOS en concreto, abrir un PDF desde otra app mediante "Abrir con" puede dejar
 
 Foliato puede abrir PDF protegidos con contraseña, proteger un PDF con contraseña y quitarla. Todo ocurre en tu dispositivo: el cifrado y el descifrado los hace la propia App y el PDF no se envía a ningún sitio. **La contraseña de un PDF nunca se guarda ni se transmite.** La escribes, Foliato la usa mientras ese documento se abre o se procesa y después se olvida, así que te la volverá a pedir la próxima vez. Foliato no puede recuperar una contraseña que hayas perdido y no tiene copia de ella.
 
+## Qué escribe Foliato en tus PDF
+
+Un PDF que guarda Foliato lleva "Foliato App" como creador y la versión de Foliato como productor, en los metadatos del propio PDF, como hacen la mayoría de herramientas de PDF. Foliato no añade nada más sobre ti ni sobre tu dispositivo. Un sello de firma visible muestra solo lo que tú decidas poner en él.
+
+## Enlaces dentro de un PDF
+
+Si un PDF contiene un enlace y lo tocas, Foliato lo abre en tu navegador. No se abre nada si no lo tocas.
+
 ## Acceso a la fototeca
 
 Foliato solo solicita acceso a tu fototeca para la herramienta Imagen a PDF, y únicamente para leer las fotos concretas que selecciones para esa conversión. La App no explora tu fototeca más allá de lo que eliges, y no accede a la cámara, al micrófono, a los contactos ni a la ubicación.

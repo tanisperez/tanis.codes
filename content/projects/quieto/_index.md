@@ -43,3 +43,7 @@ Get Quieto on your phone:
 ## Privacy Policy
 
 [Quieto Privacy Policy](/projects/quieto/privacy-policy/) - [en español](/projects/quieto/privacidad/)
+
+## Support
+
+[Quieto Support](/projects/quieto/support/) - [en español](/projects/quieto/soporte/)

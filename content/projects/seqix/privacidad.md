@@ -1,6 +1,6 @@
 ---
 title: "Seqix – Política de privacidad"
-description: "Política de privacidad de la aplicación móvil Seqix (Juego de Memoria: Secuencias), de Estanislao R. Pérez Nartallo"
+description: "Política de privacidad de la aplicación móvil y web Seqix (Juego de Memoria: Secuencias), de Estanislao R. Pérez Nartallo"
 draft: false
 ---
 
@@ -8,13 +8,14 @@ draft: false
 
 *Última actualización: 12 de diciembre de 2026*
 
-Esta política de privacidad explica cómo trata Seqix ("la App") la información cuando la usas en iOS o Android.
+Esta política de privacidad explica cómo trata Seqix ("la App") la información cuando la usas en iOS, Android o la web.
 
 ## A quién se aplica esta política
 
 - **App**: Seqix.
 - **Nombre en Google Play y en la App Store**: Juego de Memoria: Secuencias (español), Memory Game: Pattern Sequence (inglés), y el nombre traducido equivalente en cada uno de los demás idiomas de la App.
 - **Nombre de paquete / bundle ID**: `codes.tanis.seqix`.
+- **Versión web**: [seqix.pages.dev](https://seqix.pages.dev).
 - **Desarrollador**: Estanislao R. Pérez Nartallo, desarrollador individual que publica como tanis.codes.
 - **Contacto**: a través de [GitHub](https://github.com/tanisperez).
 
@@ -22,7 +23,7 @@ El desarrollador es la persona responsable de la App y de esta política.
 
 ## Qué se guarda en tu dispositivo
 
-Seqix guarda lo siguiente de forma local, usando el almacenamiento estándar de aplicaciones del sistema operativo:
+Seqix guarda lo siguiente de forma local, usando el almacenamiento estándar de aplicaciones del sistema operativo (en la web, el almacenamiento local de tu navegador):
 
 - **Tus puntuaciones máximas y la clasificación**, con el nombre que escribas en cada entrada.
 - **El último nombre que escribiste**, para rellenarlo en tu próxima partida.
@@ -30,13 +31,17 @@ Seqix guarda lo siguiente de forma local, usando el almacenamiento estándar de 
 - **Si tienes Seqix Pro desbloqueado**, para que siga funcionando sin conexión.
 - **Un contador de partidas jugadas**, que se usa solo para decidir cuándo mostrar el diálogo del propio sistema para "valorar esta app" (a través de las APIs de valoración nativas de Google y Apple). La App no sabe si de verdad has dejado una valoración.
 
-Nada de esto sale nunca de tu dispositivo, ni se comparte con nadie, incluido el propio desarrollador. Al desinstalar la App se borra todo.
+Nada de esto sale nunca de tu dispositivo, ni se comparte con nadie, incluido el propio desarrollador. Al desinstalar la App se borra todo; en la web, al borrar los datos del sitio en tu navegador.
 
 ## Seqix Pro (compra integrada)
 
 Seqix Pro es una compra única y opcional que desbloquea tableros, modos de juego, temas y packs de sonido adicionales. Se vende a través de Google Play en Android y de la App Store en iOS, y la compra la gestionan por completo Google o Apple según sus propias políticas de privacidad. El desarrollador nunca ve tu nombre, tus datos de pago ni tu cuenta de la tienda.
 
-Para mostrar el precio y comprobar si tienes Pro, la App pide a la tienda el producto y tus compras anteriores de ese producto. Es el único momento en que la App se conecta a internet. La App solo guarda la respuesta, si tienes Pro o no, en tu dispositivo.
+Para mostrar el precio y comprobar si tienes Pro, la App pide a la tienda el producto y tus compras anteriores de ese producto. Es el único momento en que la App móvil se conecta a internet. La App solo guarda la respuesta, si tienes Pro o no, en tu dispositivo. Seqix Pro no se ofrece en la versión web.
+
+## La versión web
+
+La versión web es un sitio estático alojado en Cloudflare Pages. No tiene anuncios, ni cookies, ni analítica. Como en cualquier web, el proveedor de alojamiento recibe los datos técnicos que tu navegador envía para cargar la página, como tu dirección IP, y los trata según la [política de privacidad de Cloudflare](https://www.cloudflare.com/privacypolicy/). El desarrollador no los recibe ni los guarda.
 
 ## Ninguna recogida de datos
 

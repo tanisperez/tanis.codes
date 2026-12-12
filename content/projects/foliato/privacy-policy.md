@@ -36,6 +36,14 @@ On iOS specifically, opening a PDF from another app via "Open with" can leave a 
 
 Foliato can open password-protected PDFs, protect a PDF with a password, and remove a password. All of it happens on your device: the encryption and decryption are done by the App itself, and the PDF is never sent anywhere. **A PDF's password is never stored and never transmitted.** You type it, Foliato uses it while that document is being opened or processed, and it is forgotten afterwards, so Foliato asks again the next time. Foliato cannot recover a password you have lost, and has no copy of it.
 
+## What Foliato writes into your PDFs
+
+A PDF that Foliato saves carries "Foliato App" as its creator and the Foliato version as its producer, in the PDF's own metadata, as most PDF tools do. Foliato adds nothing else about you or your device. A visible signature stamp shows only what you choose to put on it.
+
+## Links inside a PDF
+
+If a PDF contains a link and you tap it, Foliato hands it to your browser. Nothing is opened unless you tap it.
+
 ## Photo library access
 
 Foliato only requests access to your photo library for the Image to PDF tool, and only to read the specific photos you select for that conversion. The App does not browse your library beyond what you pick, and does not access your camera, microphone, contacts, or location.
