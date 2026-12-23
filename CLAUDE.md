@@ -37,7 +37,7 @@ All templates live in `layouts/`. The base template is `layouts/_default/baseof.
 
 `layouts/partials/head.html` builds **two** stylesheets from `assets/css/`:
 
-- **`style.css` (core)** — always loaded. 16 files concatenated in the order listed in the template, starting with `normalize.css` → `variables.css`. Theming variables (colors, fonts) live in `variables.css`.
+- **`style.css` (core)** — always loaded. Files concatenated in the order listed in the template, starting with `normalize.css` → `variables.css`. Theming variables (colors, fonts) live in `variables.css`.
 - **`code.css` (Prism)** — `prism.css` + `prism-custom.css`, emitted **after** the core and only on pages whose rendered content contains `<pre`, i.e. only the posts that actually have code blocks. The `Concat` target must stay `css/code.css`; naming it `css/prism.css` would collide with the source asset of the same path.
 
 Inline `code` styling lives in `main.css`, not in `prism.css`, so pages gated out of the Prism bundle still style inline code correctly.
@@ -46,9 +46,9 @@ In `pro` mode both bundles are minified and fingerprinted; in `local` mode only 
 
 ### JS
 
-`layouts/partials/javascript.html` bundles `menu.js` + `search.js` into `bundle.js`, loaded with `defer` on every page.
+`layouts/partials/javascript.html` bundles `menu.js` + `search.js` + `article.js` into `bundle.js`, loaded with `defer` on every page.
 
-`prism.js` (syntax highlighting) is **not** in that bundle: it is a standalone, self-initializing PrismJS build emitted as its own deferred script, under the same `<pre` gate as `code.css`. It is 33 KB, so keeping it off the ~94 pages without code blocks matters.
+`prism.js` (syntax highlighting) is **not** in that bundle: it is a standalone, self-initializing PrismJS build emitted as its own deferred script, under the same `<pre` gate as `code.css`. It is 33 KB, so keeping it off the pages without code blocks matters.
 
 `assets/js/libs/fuse.min.js` is not bundled either — `search.js` fetches it on demand.
 
