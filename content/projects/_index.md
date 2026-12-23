@@ -49,7 +49,14 @@ apps:
     icon: "/images/projects/latexo.svg"
     platforms: ["Linux", "Windows"]
     description: "A native system monitor: CPU, GPU, memory, disks, network and temperatures in live charts, with alerts on the rules you set."
-    label: "Download"
-    url: "https://github.com/tanisperez/latexo/releases/latest"
+    label: "Website"
+    url: "https://latexo.tanis.codes"
     github: "https://github.com/tanisperez/latexo"
+  - name: "Hórreo"
+    icon: "/images/projects/horreo.svg"
+    platforms: ["Linux", "Windows"]
+    description: "A fast native file explorer with tabs, four views, Quick look with the space bar, shared folders, and copies you can pause and undo."
+    label: "Website"
+    url: "https://horreo.tanis.codes"
+    github: "https://github.com/tanisperez/horreo"
 ---
