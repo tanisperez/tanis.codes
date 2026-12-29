@@ -59,4 +59,18 @@ apps:
     label: "Website"
     url: "https://horreo.tanis.codes"
     github: "https://github.com/tanisperez/horreo"
+  - name: "Ollada"
+    icon: "/images/projects/ollada.svg"
+    platforms: ["Linux", "Windows"]
+    description: "A light native image viewer. It opens a photo at once, browses the folder as a strip or a grid, and rotates, crops and resizes."
+    label: "Website"
+    url: "https://ollada.tanis.codes"
+    github: "https://github.com/tanisperez/ollada"
+  - name: "Hex"
+    icon: "/images/projects/hex.svg"
+    platforms: ["Linux", "Windows"]
+    description: "A light native hex editor for files of any size. It reads the bytes in 20 encodings, EBCDIC among them, and edits them with undo."
+    label: "Website"
+    url: "https://hex.tanis.codes"
+    github: "https://github.com/tanisperez/hex"
 ---
