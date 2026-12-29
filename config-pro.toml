@@ -1,6 +1,6 @@
 baseURL         = "https://tanis.codes"
 title           = "tanis.codes"
-languageCode    = "en-us"
+locale          = "en-us"
 enableGitInfo   = false
 
 [outputs]
