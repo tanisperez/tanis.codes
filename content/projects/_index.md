@@ -73,4 +73,11 @@ apps:
     label: "Website"
     url: "https://hex.tanis.codes"
     github: "https://github.com/tanisperez/hex"
+  - name: "Fardo"
+    icon: "/images/projects/fardo.svg"
+    platforms: ["Linux", "Windows"]
+    description: "A light native archive manager. It opens zip, 7z, tar and rar, extracts them safely, and adds, renames or removes files inside."
+    label: "Website"
+    url: "https://fardo.tanis.codes"
+    github: "https://github.com/tanisperez/fardo"
 ---
